@@ -1,0 +1,5 @@
+{
+  "name": "AI Presentation Generator",
+  "description": "An application that uses AI to generate visually stunning presentations based on a user-provided topic. The user enters a topic, and the AI creates the slide content, which is then rendered into a beautiful, navigable slideshow.",
+  "requestFramePermissions": []
+}
